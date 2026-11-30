@@ -2,7 +2,8 @@
 
 <p align="center">
   <strong>AI/ML Engineer & Product Builder</strong><br/>
-  B.Tech in AI & ML at MIT Manipal, graduating Oct 2026
+  B.Tech in AI & ML at MIT Manipal, graduating Oct 2026<br/>
+  <sub>🟢 Open to full-time AI/ML Engineer roles from 2026</sub>
 </p>
 
 <p align="center">
@@ -39,6 +40,14 @@
   </tr>
 </table>
 
+<p align="center">
+  <b>At a glance:</b>
+  32M ratings processed with PySpark ·
+  0.94 ROC-AUC on chest X-ray pneumonia detection ·
+  RAG answers grounded in FAISS + MMR with cited sources ·
+  Grad-CAM evidence on every vision prediction
+</p>
+
 ---
 
 ### What I Am Building Toward
@@ -58,6 +67,7 @@
 | --- | --- | --- |
 | **[DocIntel-RAG](https://github.com/aryan12375/DocIntel-RAG)** | Production-style RAG system with FAISS search, MMR reranking, source highlighting, and confidence scoring. | Shows I can build retrieval systems that are grounded, inspectable, and useful beyond a chat demo. |
 | **[face-forge-deepfake-detector](https://github.com/aryan12375/face-forge-deepfake-detector)** | Deepfake detection lab using EfficientNet-B4, Grad-CAM, FastAPI, React, and PyTorch. | Turns a model into an explainable application that users can actually inspect. |
+| **[PneumoScan](https://github.com/aryan12375/PneumoScan-Chest-X-Ray-AI-Diagnostics)** | DenseNet-121 pneumonia detector for chest X-rays with CLAHE preprocessing, Grad-CAM heatmaps, and a Streamlit clinician UI. | Shows medical-imaging ML tuned for sensitivity, with visual evidence a reviewer can check. |
 | **[Mental-Health-Agent](https://github.com/aryan12375/Mental-Health-Agent)** | Safety-first conversational agent with risk scoring, passive digital phenotyping, and intervention protocols. | Combines AI product thinking with guardrails for a sensitive real-world domain. |
 | **[Multimodal Sentiment Analysis](https://github.com/aryan12375/Multimodal-sentiment-analysis-)** | BERT + Wav2Vec2 sentiment pipeline with cross-attention fusion, sarcasm detection, and explainability. | Demonstrates multimodal ML, interpretation, and end-to-end experimentation. |
 | **[Green MLOps](https://github.com/aryan12375/Carbon-aware-experiment-tracking-)** | Carbon-aware experiment tracking with runtime footprint estimates and adaptive quantization gates. | Pushes ML engineering toward systems that are accurate, efficient, and accountable. |
