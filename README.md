@@ -26,12 +26,12 @@
     <td width="58%" valign="middle">
       <h3>Building AI systems that explain themselves</h3>
       <p>
-        I turn ML ideas into inspectable products: source-backed RAG, explainable vision,
-        production APIs, and clean user interfaces around technical systems.
+        I'm a final-year AI &amp; ML student at MIT Manipal. Most of my projects come back to
+        one idea: if a model makes a decision, it should be able to show why.
       </p>
       <p>
-        My work sits where applied machine learning, product engineering, and trustworthy
-        evidence meet.
+        For a RAG answer that means the source. For a vision model it means a heatmap.
+        I also like building the API and UI around it, so it's more than a notebook.
       </p>
     </td>
     <td width="42%" align="center" valign="middle">
@@ -44,34 +44,23 @@
   <b>At a glance:</b>
   32M ratings processed with PySpark ·
   0.94 ROC-AUC on chest X-ray pneumonia detection ·
-  RAG answers grounded in FAISS + MMR with cited sources ·
-  Grad-CAM evidence on every vision prediction
+  RAG answers with cited sources ·
+  Grad-CAM heatmaps on vision models
 </p>
-
----
-
-### What I Am Building Toward
-
-| Focus | What I care about |
-| --- | --- |
-| **Source-grounded intelligence** | RAG systems with FAISS retrieval, MMR reranking, confidence scoring, and citation-first answers. |
-| **Explainable vision** | Deepfake and medical-imaging workflows that pair model decisions with Grad-CAM style visual evidence. |
-| **Responsible MLOps** | Carbon-aware experiment tracking, quantization gates, and practical ways to make model runs more efficient. |
-| **Human-facing AI products** | FastAPI, React, Streamlit, and usable UX layers around ML systems so the work leaves the notebook. |
 
 ---
 
 ### Selected Work
 
-| Project | What it does | Why it matters |
+| Project | What it is | Why I built it |
 | --- | --- | --- |
-| **[DocIntel-RAG](https://github.com/aryan12375/DocIntel-RAG)** | Production-style RAG system with FAISS search, MMR reranking, source highlighting, and confidence scoring. | Shows I can build retrieval systems that are grounded, inspectable, and useful beyond a chat demo. |
-| **[face-forge-deepfake-detector](https://github.com/aryan12375/face-forge-deepfake-detector)** | Deepfake detection lab using EfficientNet-B4, Grad-CAM, FastAPI, React, and PyTorch. | Turns a model into an explainable application that users can actually inspect. |
-| **[PneumoScan](https://github.com/aryan12375/PneumoScan-Chest-X-Ray-AI-Diagnostics)** | DenseNet-121 pneumonia detector for chest X-rays with CLAHE preprocessing, Grad-CAM heatmaps, and a Streamlit clinician UI. | Shows medical-imaging ML tuned for sensitivity, with visual evidence a reviewer can check. |
-| **[Mental-Health-Agent](https://github.com/aryan12375/Mental-Health-Agent)** | Safety-first conversational agent with risk scoring, passive digital phenotyping, and intervention protocols. | Combines AI product thinking with guardrails for a sensitive real-world domain. |
-| **[Multimodal Sentiment Analysis](https://github.com/aryan12375/Multimodal-sentiment-analysis-)** | BERT + Wav2Vec2 sentiment pipeline with cross-attention fusion, sarcasm detection, and explainability. | Demonstrates multimodal ML, interpretation, and end-to-end experimentation. |
-| **[Green MLOps](https://github.com/aryan12375/Carbon-aware-experiment-tracking-)** | Carbon-aware experiment tracking with runtime footprint estimates and adaptive quantization gates. | Pushes ML engineering toward systems that are accurate, efficient, and accountable. |
-| **[Movie Rating Pipeline](https://github.com/aryan12375/movie-rating-analysis-pyspark)** | PySpark pipeline built for large-scale movie-rating analysis across millions of records. | Highlights data engineering fundamentals at a scale where clean pipelines matter. |
+| **[DocIntel-RAG](https://github.com/aryan12375/DocIntel-RAG)** | RAG over your documents: FAISS search, MMR reranking, confidence scores, and every answer linked to the passage it came from. | A friend suggested it. I wanted the answers to be checkable, not just plausible. |
+| **[face-forge-deepfake-detector](https://github.com/aryan12375/face-forge-deepfake-detector)** | Deepfake detector (EfficientNet-B4) with Grad-CAM heatmaps and FFT analysis. FastAPI backend, React frontend. | Started as my Computer Vision course project. |
+| **[PneumoScan](https://github.com/aryan12375/PneumoScan-Chest-X-Ray-AI-Diagnostics)** | Pneumonia detection from chest X-rays with DenseNet-121, Grad-CAM heatmaps, and a Streamlit UI. 0.94 ROC-AUC. | My first try at AI in healthcare. |
+| **[Mental-Health-Agent](https://github.com/aryan12375/Mental-Health-Agent)** | Support chatbot where a risk check runs before the LLM replies, and high-risk messages get crisis resources instead. | Mental health matters to me and I wanted to build something that does some good. |
+| **[Multimodal Sentiment Analysis](https://github.com/aryan12375/Multimodal-sentiment-analysis-)** | Sentiment from text (BERT) and voice (Wav2Vec2) combined with cross-attention, plus sarcasm detection and SHAP. | The hardest one I've built. It nearly drove me mad. |
+| **[Green MLOps](https://github.com/aryan12375/Carbon-aware-experiment-tracking-)** | Experiment tracker that logs the carbon cost of training and can pause runs or suggest quantization to cut it. | Environmental reasons. Training models uses a lot of energy. |
+| **[Movie Rating Pipeline](https://github.com/aryan12375/movie-rating-analysis-pyspark)** | PySpark analysis of 32 million MovieLens ratings with a Streamlit dashboard. | Big Data Analytics course project. |
 
 ---
 
@@ -109,11 +98,9 @@
 
 ---
 
-### The Throughline
+### How I think about it
 
-I like building systems that make model output easier to trust. If a pipeline makes a prediction, I want to show the evidence. If an LLM gives an answer, I want to show the source. If an experiment improves performance, I want to know what it cost.
-
-Useful, explainable, and built with enough care that someone else can pick it up and believe in it.
+If a model makes a prediction, show the evidence. If an LLM gives an answer, show the source. If an experiment improves accuracy, know what it cost.
 
 ---
 
