@@ -58,8 +58,8 @@
 | **[face-forge-deepfake-detector](https://github.com/aryan12375/face-forge-deepfake-detector)** | Deepfake detector (EfficientNet-B4) with Grad-CAM heatmaps and FFT analysis. FastAPI backend, React frontend. | Started as my Computer Vision course project. |
 | **[PneumoScan](https://github.com/aryan12375/PneumoScan-Chest-X-Ray-AI-Diagnostics)** | Pneumonia detection from chest X-rays with DenseNet-121, Grad-CAM heatmaps, and a Streamlit UI. 0.94 ROC-AUC. | My first try at AI in healthcare. |
 | **[Mental-Health-Agent](https://github.com/aryan12375/Mental-Health-Agent)** | Support chatbot where a risk check runs before the LLM replies, and high-risk messages get crisis resources instead. | Mental health matters to me and I wanted to build something that does some good. |
-| **[Multimodal Sentiment Analysis](https://github.com/aryan12375/Multimodal-sentiment-analysis-)** | Sentiment from text (BERT) and voice (Wav2Vec2) combined with cross-attention, plus sarcasm detection and SHAP. | The hardest one I've built. It nearly drove me mad. |
-| **[Green MLOps](https://github.com/aryan12375/Carbon-aware-experiment-tracking-)** | Experiment tracker that logs the carbon cost of training and can pause runs or suggest quantization to cut it. | Environmental reasons. Training models uses a lot of energy. |
+| **[Multimodal Sentiment Analysis](https://github.com/aryan12375/multimodal-sentiment-analysis)** | Sentiment from text (BERT) and voice (Wav2Vec2) combined with cross-attention, plus sarcasm detection and SHAP. | The hardest one I've built. It nearly drove me mad. |
+| **[Green MLOps](https://github.com/aryan12375/carbon-aware-experiment-tracking)** | Experiment tracker that logs the carbon cost of training and can pause runs or suggest quantization to cut it. | Environmental reasons. Training models uses a lot of energy. |
 | **[Movie Rating Pipeline](https://github.com/aryan12375/movie-rating-analysis-pyspark)** | PySpark analysis of 32 million MovieLens ratings with a Streamlit dashboard. | Big Data Analytics course project. |
 
 ---
